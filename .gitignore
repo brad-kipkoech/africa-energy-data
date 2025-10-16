@@ -5,4 +5,5 @@ pycache/
 venv/
 .ipynb_checkpoints/
 data/.json
-data/.csv
+data/.csvextract/
+*.deb
