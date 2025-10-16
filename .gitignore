@@ -1,0 +1,8 @@
+.env
+pycache/
+.pyc
+.log
+venv/
+.ipynb_checkpoints/
+data/.json
+data/.csv
